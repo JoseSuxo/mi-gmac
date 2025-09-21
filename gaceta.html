@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaceta Municipal - Gobierno Autónomo Municipal de Caranavi</title>
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/styles-gaceta.css">
+    <link rel="stylesheet" href="assets/css/footer-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="assets/js/dark.js"></script>
+</head>
+<body>
+    <!--BOTON DEL MODO OSCURO-->
+    <div class="switcher">
+        <button class="switcher__btn">
+            <span class="switcher__icon-light">
+                <i class="fa-solid fa-moon switcher__icon"></i>
+            </span>
+            <span class="switcher__icon-dark">
+                <i class="fa-solid fa-lightbulb switcher__icon"></i>
+            </span>
+        </button>
+    </div>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="hero-image">
+            <img src="https://images.pexels.com/photos/5668473/pexels-photo-5668473.jpeg?auto=compress&cs=tinysrgb&w=1920&h=600&fit=cro" alt="Paisaje montañoso de Bolivia - Región de los Yungas">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <h1>Gobierno Autónomo Municipal de Caranavi</h1>
+                    <p>Gaceta Municipal Oficial - Yungas, La Paz, Bolivia</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-gavel"></i>
+                            <span>Decretos Municipales</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-balance-scale"></i>
+                            <span>Normativa Vigente</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Transparencia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>Gaceta Municipal</h1>
+                <p>Publicaciones oficiales del Gobierno Autónomo Municipal de Caranavi</p>
+            </div>
+
+            <div class="content-wrapper">
+                <div class="content-main">
+                    <!-- Search and Filters -->
+                    <div class="search-section">
+                        <div class="search-box">
+                            <input type="text" placeholder="Buscar en la gaceta municipal..." id="searchInput" aria-label="Buscar publicaciones">
+                            <button type="button" id="searchBtn" aria-label="Buscar">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="filters">
+                            <select id="yearFilter" aria-label="Filtrar por año">
+                                <option value="">Todos los años</option>
+                            </select>
+                            
+                            <select id="typeFilter" aria-label="Filtrar por tipo">
+                                <option value="">Todos los tipos</option>
+                            </select>
+                            
+                            <select id="monthFilter" aria-label="Filtrar por mes">
+                                <option value="">Todos los meses</option>
+                                <option value="01">Enero</option>
+                                <option value="02">Febrero</option>
+                                <option value="03">Marzo</option>
+                                <option value="04">Abril</option>
+                                <option value="05">Mayo</option>
+                                <option value="06">Junio</option>
+                                <option value="07">Julio</option>
+                                <option value="08">Agosto</option>
+                                <option value="09">Septiembre</option>
+                                <option value="10">Octubre</option>
+                                <option value="11">Noviembre</option>
+                                <option value="12">Diciembre</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Publications Grid -->
+                    <div class="publications-container">
+                        <div class="publications-grid" id="publicationsGrid">
+                            <!-- Publications will be loaded here dynamically -->
+                        </div>
+                        
+                        <div class="loading-spinner" id="loadingSpinner">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <span>Cargando publicaciones...</span>
+                        </div>
+                        
+                        <div class="no-results" id="noResults" style="display: none;">
+                            <i class="fas fa-search"></i>
+                            <h3>No se encontraron resultados</h3>
+                            <p>Intenta ajustar los filtros de búsqueda o usar términos diferentes.</p>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination" id="pagination">
+                        <button class="pagination-btn" id="prevBtn" disabled>
+                            <i class="fas fa-chevron-left"></i> Anterior
+                        </button>
+                        <div class="pagination-info">
+                            <span id="pageInfo">Página 1 de 1</span>
+                        </div>
+                        <button class="pagination-btn" id="nextBtn">
+                            Siguiente <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-content" id="footerContent">
+                    <!-- Footer content will be loaded from JSON -->
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Gobierno Autónomo Municipal de Caranavi. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="#" onclick="showFooterPage('politica-privacidad'); return false;">Política de Privacidad</a>
+                        <a href="#" onclick="showFooterPage('terminos-uso'); return false;">Términos de Uso</a>
+                        <a href="#" onclick="showFooterPage('mapa-sitio'); return false;">Mapa del Sitio</a>
+                        <a href="#" onclick="showFooterPage('accesibilidad'); return false;">Accesibilidad</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="assets/js/footer-content.js"></script>
+    <script src="assets/js/script-gaceta.js"></script>
+</body>
+</html>

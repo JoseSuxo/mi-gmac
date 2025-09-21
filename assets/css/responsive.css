@@ -1,0 +1,1028 @@
+@media (min-width: 1600px){
+    .layout {
+        min-width: 1600px;
+    }
+    .layout__menu{
+        padding: 3rem 8rem;
+    }
+    .layout__banner{
+        min-height: 80rem;
+        margin: 0 9rem;
+        padding-right: 0;
+        padding-left: 10rem;
+        padding-top: 15rem;
+        padding-bottom: 15rem;
+    }
+    .services__header{
+        padding-top: 5rem;
+    }
+    .services__service{
+        padding: 6rem 3rem;
+    }
+    .service__container-img{
+        margin-right: 0.5rem;
+        margin-left: -2rem;
+        max-width: 12.5rem;
+    }
+    
+    .service-shapes--shape1{
+    top: -7%;
+    }
+}
+
+@media (min-width: 1401px) and (max-width: 1599px){
+    .banner__title{
+        font-size: 6.5rem;  /*es 8 rem*/
+    }
+    .layout__banner{
+        min-height: 75rem;
+        margin: 0 9rem;
+        padding-right: 0;
+        padding-left: 15rem;
+        padding-top: 18rem;
+        padding-bottom: 15rem;
+    }
+}
+
+@media (min-width: 1199px) and (max-width: 1400px){
+    .reviews__grid,
+    .clients__container,
+    .news__container,
+    .footer__container{
+        max-width: 100%;
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+    .projects__all{
+        gap: 3rem;
+    }
+    .banner__title{
+        font-size: 6.5rem;  /*es 8 rem*/
+    }
+    .proyect-shapes--shape1{
+        top: 1%;
+        right: 13%;
+    }
+    .stats__description,
+    .clients__description{
+        width: 90%;
+    }
+}
+
+@media (max-width: 1200px){
+    .layout{
+        min-width: 999px;
+    }
+    .nav__item{
+        margin: 0 2rem;
+    }
+    .banner__title{
+        font-size: 6rem;
+    }
+    .layout__banner{
+        min-height: 40rem;
+        margin: 0 1rem;
+        padding-right: 0;
+        padding-left: 5rem;
+        padding-top: 12rem;
+        padding-bottom: 15rem;
+    }
+    .layout__services{
+        margin: 10rem 7rem;
+        margin-bottom: 0;
+    }
+
+    .reviews__grid,
+    .clients__container,
+    .news__container,
+    .footer__container{
+        max-width: 96rem;
+    }
+    .services__service{
+        padding: 4rem 1.5rem;
+    }
+    .service__container-img{
+        max-width: 6rem;
+    }
+    .layout__projects{
+        padding: 10rem 8rem;
+    }
+    .projects__all{
+        gap: 3rem;
+    }
+    .proyect-shapes--shape1{
+        top: 7%;
+        right: 13%;
+    }
+    .layout__stats,
+    .layout__clientes{
+    padding: 10rem 7rem;
+    }
+    .clients__title{
+        width: 70%;
+    }
+    .clients__description{
+        width: 60%;
+    }
+    .layout__news{
+        padding: 8rem 0;
+    }
+    .news__list{
+        display: flex;
+        flex-direction: column;
+    }
+    .news__new:last-child{
+        border-left: none;
+        padding-left: 0;
+    }
+    .layout__contact{
+        padding-top: 8rem;
+        padding-bottom: 5rem;
+    }
+    .stats__description,
+    .clients__description{
+        width: 90%;
+    }
+    .contact__thumb--laptop{
+        bottom: 0;
+        left: 8rem;
+    }
+    .contact__thumb--mobile{
+        bottom: 0;
+        right: -2rem;
+    }
+    .contact__img{
+        width: 90%; 
+    }
+}
+
+@media (max-width: 1080px){
+    .layout{
+        min-width: auto;
+    }
+    .navbar__nav{
+        display: none;
+    }
+    .navbar__mobile-btn{
+        display: block;
+        cursor: pointer;
+    }
+    .layout__banner{
+        min-height: 100%;
+        margin: 0 3rem;
+        padding-top: 8rem;
+        padding-bottom: 12rem;
+    }
+    .banner__content{
+        width: 65%;
+    }
+    .banner__title{
+        font-size: 5rem;
+    }
+    .banner__btn{
+        padding: 2rem 3.5rem;
+    }
+    .shapes__item{
+        width: 50%;
+    }
+    .shapes__item--shape7{
+        top: 0;
+        right: 5rem;
+        width: 40%;
+    }
+    .reviews__grid,
+    .clients__container,
+    .news__container,
+    .footer__container{
+        max-width: 75rem;
+    }
+    .layout__services{
+        padding-bottom: 3rem;
+    }
+    .services__subtitle,
+    .projects__subtitle,
+    .stats__subtitle,
+    .reviews__subtitle,
+    .clients__subtitle,
+    .news__subtitle,
+    .contact__subtitle{
+        font-size: 1.8rem;
+    }
+    .services__title, 
+    .projects__title,
+    .stats__title,
+    .reviews__title,
+    .news__title,
+    .contact__title{
+        font-size: 3.5rem;
+    }
+    .services__list{
+        flex-direction: column;
+    }
+
+    .service__container-img{
+        margin-right: 1rem;
+        margin-left: -1rem;
+        max-width: 10.5rem;
+    }
+    .services__service{
+        width: 95%;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+        padding: 4rem 2.5rem;
+    }
+    .service-shapes--shape2{
+        top: 71%;
+        left: 52%;
+    }
+    .layout__projects{
+        padding: 8rem 4rem;
+    }
+
+    .proyect-shapes--shape1{
+        top: 5%;
+        right: 13%;
+    }
+    .layout__stats,
+    .layout__clientes{
+        padding: 8rem 5rem;
+    }
+    .stats__description,
+    .clients__description{
+        font-size: 1.9rem;
+        width: 100%;
+    }
+    .stats__progress{
+        flex-wrap: wrap;
+    }
+    .stats__stat{
+        width: calc(50% - 1.5rem);
+    }
+    .layout__reviews{
+        padding-top: 8rem;
+        padding-bottom: 5rem;
+    }
+    .reviews__description,
+    .news__description{
+        width: 100%;
+        font-size: 1.8rem;
+    }
+    .reviews__container{
+        flex-direction: column;
+    }
+    .clients__title{
+        width: 100%;
+        font-size: 5rem;
+    }
+    .clients__logos{
+        flex-wrap: wrap;
+    }
+    .clients__item{
+        width: calc(50% - 3rem);
+    }
+    .layout__news{
+        padding: 8rem 0;
+    }
+    .layout__contact{
+        padding-top: 8rem;
+        padding-bottom: 4rem;
+    }
+    .layout__contact::before{
+        height: 60rem;
+    }
+    .contact__title{
+        width: 100%;
+    }
+    .contact__btn{
+        padding: 1.8rem 3.5rem;
+    }
+    .contact__thumb--chat{
+        margin-right: -13rem;
+        margin-bottom: -0.8rem;
+    }
+    .contact__img{
+        width: 100%;
+    }
+    .contact__thumb--laptop{
+        bottom: 0;
+        left: -2rem;
+    }
+    .contact__thumb--mobile{
+        bottom: 0;
+        right: -2rem;
+    }
+    .contact__img{
+        width: 80%; 
+    }
+    .social__img{
+        font-size: 2.5rem;
+    }
+    .footer__main{
+        display: flex;
+        flex-direction: column;
+    }
+    .footer__fleft{
+        width: 100%;
+    }
+    .fleft__container{
+        border: none;
+    }
+    .footer__fright{
+        width: 100%;
+        margin-bottom: -2rem;
+    }
+    .footer__bottom{
+        flex-direction: column;
+    }
+    .footer__copyright{
+        flex-basis: auto;
+        text-align: center;
+        display: block;
+        margin-bottom: 1rem;
+    }
+    .footer__links{
+        flex-basis: auto;
+        text-align: center;
+    }
+    .footer__flinks{
+        justify-content: center;
+    }
+}
+
+@media (max-width: 800px){  /*      ojo tomar esta referencia del baner */
+    .layout__banner{
+        margin: 0 3rem;
+        padding: 8rem 3rem;
+    }
+    .banner__title{
+        font-size: 4rem;
+    }
+    .layout__services{
+        margin: 6rem 7rem;
+    }
+    .reviews__grid,
+    .clients__container,
+    .news__container,
+    .footer__container{
+        max-width: 54rem;
+    }
+    .layout__projects{
+        padding: 6rem 5rem;
+    }
+    .projects__all{
+        flex-direction: column;
+    }
+    .projects__project{
+        width: 100%;
+    }
+    .layout__stats,
+    .layout__clientes{
+        padding: 6rem 3rem;
+    }
+    .stat__count{
+        font-size: 4.4rem;
+    }
+    .layout__reviews{
+        padding-top: 6rem;
+        padding-bottom: 3rem;
+    }
+    .reviews__review{
+        padding-top: 2rem;
+        padding-bottom: 3rem;
+    }
+    .layout__news{
+        padding: 6rem 0;
+    }
+    .new__img{
+        width: 100%;
+    }
+    .news__new{
+        display: flex;
+        flex-direction: column;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+        padding-right: 2rem;
+        padding-left: 0;
+    }
+    .new__container-img{
+        width: 100%;
+    }
+    .new__title{
+        font-size: 2rem;
+    }
+    .layout__contact{
+        padding-top: 6rem;
+        padding-bottom: 4rem;
+    }
+    .layout__contact::before{
+        height: 48rem;
+    }
+    .contact__thumb--chat{
+        margin-right: -35rem;
+        margin-bottom: -0.8rem;
+    }
+
+    .contact__thumb--laptop{
+        bottom: 0;
+        left: -3rem;
+    }
+    .contact__thumb--mobile{
+        bottom: 0;
+        right: -14rem;
+    }
+    .contact__img{
+        width: 70%; 
+    }
+    .fleft__container{
+        padding-right: 0;
+        margin-right: 0;
+        margin-bottom: 4rem;
+    }
+    .fleft__title{
+        font-size: 2.4rem;
+        line-height: 1;
+    }
+}
+
+@media (max-width: 640px){
+    .layout__banner{
+        margin: 0 2rem;
+        padding: 6rem 2rem;
+    }
+    .shapes__item--shape6{
+        opacity: 50%;
+    }
+    .banner__title{
+        font-size: 3.5rem;
+    }
+    .layout__projects,
+    .layout__container,
+    .contact__container,
+    .reviews__grid,
+    .clients__container,
+    .news__container,
+    .footer__container{
+        padding-left: 2.5rem;
+        padding-right: 2.5rem;
+    }
+    .layout__services{
+        margin-left: 2.5rem;
+        margin-right: 1rem;
+    }
+    .service-shapes--shape1{
+        top: -2.5%;
+        right: 4%;
+        width: 90%;
+    }
+    .contact__thumb--chat{
+        margin-right: -35rem;
+        margin-bottom: 5.1rem;
+    }
+
+    .contact__thumb--laptop{
+        bottom: 0;
+        left: -8rem;
+    }
+    .contact__thumb--mobile{
+        bottom: 0;
+        right: -22rem;
+    }
+    .contact__img{
+        width: 60%; 
+    }
+    .footer__fright{
+        display: flex;
+        flex-direction: row;
+        flex-basis: 100%;
+        gap: 4rem;
+        margin-bottom: -6rem;
+    }
+    .footer__widget--50{
+        flex-basis: auto;
+    }
+    .fleft__title{
+        font-size: 2.4rem;
+    }
+}
+/* ========================================
+    🔥 MEJORAS PARA MÓVILES PEQUEÑOS
+   ======================================== */
+
+@media (max-width: 480px){
+    /* 📱 MEJORA: Nueva media query para móviles más pequeños */
+    
+    /* 🎯 MEJORA: Layout general más compacto */
+    .layout{
+        min-width: auto;
+        overflow-x: hidden;
+    }
+    
+    /* 🎯 MEJORA: Banner más compacto y centrado */
+
+    .banner__title{
+        font-size: 3.5rem;
+        line-height: 1.3;
+        margin-bottom: 10rem;
+    }
+    
+    .banner__btn{
+        padding: 1rem;
+        font-size: 1.5rem;
+        width: 100%;
+        max-width: 250px;
+        display: block;
+        margin: 0 auto;
+        
+    }
+    
+    /* 🎯 MEJORA: Shapes más pequeñas y optimizadas */  
+    .shapes__item--shape7{
+        width: 35%;
+    }
+    
+    /* 🎯 MEJORA: Servicios completamente rediseñados para móvil */
+    .layout__services{
+        margin: 3rem 1rem;
+        padding: 0;
+    }
+    
+    .services__header{
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+    
+    .services__subtitle{
+        font-size: 1.4rem;
+    }
+    
+    .services__title{
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+    
+    .services__service{
+        width: 100%;
+        padding: 2.5rem 1.5rem;
+        margin: 0 0 2rem 0;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .service__container-img{
+        margin: 0 auto 1.5rem auto;
+        max-width: 8rem;
+    }
+    
+    .service__title{
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .service__description{
+        font-size: 1.4rem;
+        text-align: justify;
+        margin-bottom: 1.5rem;
+        line-height: 1.5;
+    }
+    
+    .service__more{
+        font-size: 1.4rem;
+        padding-left: 0;
+        text-align: center;
+    }
+    
+    .service__more::before{
+        display: none;
+    }
+
+    .service__container-img{
+        max-width: 11.5rem;
+    }
+    /* 🎯 MEJORA: Proyectos optimizados */
+    .layout__projects{
+        padding: 4rem 1.5rem;
+    }
+    
+    .projects__header{
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .projects__subtitle{
+        font-size: 1.4rem;
+    }
+    
+    .projects__title{
+        font-size: 2.5rem;
+    }
+    
+    .projects__categories{
+        gap: 2rem;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 3rem;
+    }
+    
+    .categories__item{
+        font-size: 1.6rem;
+        padding: 0.5rem 0;
+    }
+    
+    .projects__all{
+        gap: 2rem;
+    }
+    
+    .projects__project{
+        width: 100%;
+    }
+    
+    .project__tags{
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .project__content{
+        padding: 2.5rem 2rem;
+    }
+    
+    .project__title{
+        font-size: 2rem;
+        text-align: center;
+    }
+    
+    /* 🎯 MEJORA: Estadísticas más compactas */
+    .layout__stats,
+    .layout__clientes{
+        padding: 4rem 1.5rem;
+    }
+    
+    .stats__title,
+    .clients__title{
+        font-size: 2.5rem;
+        line-height: 1.2;
+        text-align: center;
+    }
+    
+    .stats__description,
+    .clients__description{
+        font-size: 1.5rem;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .stats__progress{
+        gap: 2rem;
+    }
+    
+    .stats__stat{
+        width: 47%;
+        padding: 2rem 1rem;
+    }
+    
+    .stat__count{
+        font-size: 3rem;
+    }
+    
+    .stat__title{
+        font-size: 1.6rem;
+    }
+    
+    /* 🎯 MEJORA: Reviews más legibles */
+    .layout__reviews{
+        padding: 4rem 1.5rem 3rem;
+    }
+    
+    .reviews__header{
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+    
+    .reviews__subtitle{
+        font-size: 1.4rem;
+    }
+    
+    .reviews__title{
+        font-size: 2.5rem;
+    }
+    
+    .reviews__description{
+        width: 100%;
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    
+    .reviews__container{
+        gap: 2rem;
+    }
+    
+    .reviews__review{
+        padding: 2rem 0;
+    }
+    
+    .review__description{
+        font-size: 1.8rem;
+        line-height: 1.4;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .review__author{
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    /* 🎯 MEJORA: Clientes más organizados */
+    .clients__logos{
+        justify-content: center;
+        gap: 2rem;
+    }
+    
+    .clients__item{
+        width: calc(50% - 1rem);
+        text-align: center;
+    }
+    
+    .clients__img{
+        max-width: 100%;
+        height: auto;
+    }
+    
+    /* 🎯 MEJORA: Noticias completamente rediseñadas */
+    .layout__news{
+        padding: 4rem 1.5rem;
+    }
+    
+    .news__header{
+        margin-bottom: 3rem;
+    }
+    
+    .news__subtitle{
+        font-size: 1.4rem;
+    }
+    
+    .news__title{
+        font-size: 2.5rem;
+    }
+    
+    .news__description{
+        font-size: 1.5rem;
+    }
+    
+    .news__new{
+        flex-direction: column;
+        padding: 2rem 0;
+        gap: 1.5rem;
+        text-align: center;
+    }
+    
+    .new__container-img{
+        width: 100%;
+        margin: 0 auto;
+    }
+    
+    .new__img{
+        height: 200px;
+        object-fit: cover;
+    }
+    
+    .new__title{
+        font-size: 1.8rem;
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+    
+    .new__description{
+        font-size: 1.4rem;
+        text-align: justify;
+        margin-bottom: 1.5rem;
+    }
+    
+    .new__more{
+        font-size: 1.5rem;
+    }
+    
+    /* 🎯 MEJORA: Contacto más compacto */
+    .layout__contact{
+        padding-top: 4rem;
+        padding-bottom: 2rem;
+    }
+    
+    .layout__contact::before{
+        height: 35rem;
+    }
+    
+    .contact__container{
+        padding: 0 1.5rem;
+    }
+    
+    .contact__header{
+        margin-bottom: 3rem;
+    }
+    
+    .contact__subtitle{
+        font-size: 1.6rem;
+    }
+
+    .contact__title{
+        font-size: 2rem;
+        line-height: 1.2;
+        margin-bottom: 3rem;
+    }
+    
+    .contact__images{
+        margin-top: 2rem;
+    }
+    
+    .contact__thumb--chat{
+        margin-right: -33rem;
+        margin-bottom: 2rem;
+        margin-top: -3rem;
+        width: 60rem;
+        position: relative;
+    }
+
+    .close-form-btn{
+        margin-top: -1.5rem !important;
+        margin-right: -1rem !important;
+        height: 10% !important;
+        width: 7% !important;
+    }
+    .form-title{
+        font-size: 2rem !important;
+    }
+    
+    .contact__thumb--laptop{
+        margin-left: 2rem;
+    }
+    
+    .contact__thumb--mobile{
+        margin-right: 2rem;
+    }
+    
+    .contact__img{
+        width: 50%;
+    }
+    
+    /* 🎯 MEJORA: Footer completamente rediseñado */
+    .footer__container{
+        padding: 0 1.5rem;
+    }
+    
+    .footer__main{
+        flex-direction: column;
+        gap: 3rem;
+    }
+    
+    .footer__fleft{
+        width: 100%;
+    }
+    
+    .fleft__container{
+        border: none;
+        padding-right: 0;
+        margin-right: 0;
+        margin-bottom: 2rem;
+    }
+    
+    .fleft__title{
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        
+    }
+    
+    .fleft__subtitle{
+        font-size: 1.4rem;
+        margin-bottom: 2rem;
+    }
+    
+    .fleft__group{
+        flex-direction: column;
+        height: auto;
+        padding: 1.5rem;
+        gap: 1rem;
+    }
+    
+    .fleft__form-control{
+        width: 100%;
+        padding: 1rem;
+        margin: 0;
+        text-align: center;
+    }
+    
+    .fleft__btn{
+        width: 100%;
+        height: auto;
+        padding: 1.2rem 2rem;
+    }
+    
+    .footer__fright{
+        width: 100%;
+        
+        gap: 2rem;
+        margin-bottom: 0;
+    }
+    
+    .footer__widget{
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+    
+    .footer__widget--50,
+    .footer__widget--25{
+        flex-basis: 100%;
+    }
+    
+    .widget__title{
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .widget__link{
+        font-size: 1.4rem;
+        padding: 0.5rem 0;
+    }
+    
+    .footer__bottom{
+        padding: 1.5rem 0;
+        text-align: center;
+    }
+    
+    .footer__copyright{
+        margin-bottom: 1.5rem;
+    }
+    
+    .copyright__text{
+        font-size: 1.3rem;
+    }
+    .footer__widget {
+        margin-top: -2rem;
+        text-align: left !important;
+    }
+    .footer__flinks{
+        justify-content: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    .flinks__title{
+        font-size: 1.3rem;
+    }
+    
+    /* 🎯 MEJORA: Botón switcher más accesible */
+    .switcher{
+        top: 15rem;
+        left: 0;
+        padding: 0.8rem;
+    }
+    
+    .switcher__icon-light,
+    .switcher__icon-dark{
+        font-size: 1.6rem;
+        height: 3rem;
+        width: 3rem;
+        line-height: 2.8rem;
+    }
+    
+    /* 🎯 MEJORA: Footer social mejorado */
+    .footer-social{
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .footer-social a{
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+    
+    .footer-contact p{
+        text-align: left !important;
+        font-size: 1.4rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .footer-logo h3{
+        font-size: 1.6rem;
+    }
+    
+    .footer-logo p{
+        font-size: 1.2rem;
+        text-align: left !important;
+    }
+    
+    .footer-description{
+        text-align: justify;
+        font-size: 1.4rem;
+        line-height: 1.5;
+    }
+    .flinks__item--separator::after{
+    content: "";
+    height: 4px;
+    width: 4px;
+    background-color: #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 46%;
+    right: -10%;
+}
+}

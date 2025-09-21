@@ -1,0 +1,103 @@
+/*VARIABLES*/
+:root {
+    --mx-width: 1320px;
+    --color-text-body: #D3D3D4;
+    --color-primary: #5956e9;
+    --color-secondary: #D3D3D4;
+    --color-banner: #27272E;
+    --color-text-btn: #FFFFFF;
+    --color-bg-btn: #2525BA;
+    --color-subtitle: #c75c6f;
+    --color-title: #D3D3D4;
+    --color-bg-services: #27272E;
+    --color-bg-projets: #292930;
+    --color-bg-dark: #27272E;
+    --color-text-description: #99A1AA;
+    --color-hover-dark: #FFDC60;
+    --color-border: #393940;
+    --color-btn-dark: #2e2e27;
+}
+body{
+    background-color: #212121;
+}
+.layout__banner{
+    background-color: var(--color-banner);
+    background: var(--color-banner);
+}
+.nav__submenu{
+    background-color: var(--color-banner);
+}
+.banner__btn{
+    background-color: var(--color-primary);
+}
+.menu__navbar--fixed{
+    background-color: var(--color-banner);
+}
+.services__service{
+
+    background: linear-gradient(180deg, var(--color-banner), rgba(255, 255, 255, 0));
+    background-color: var(--color-banner);
+    border-image-source: linear-gradient(90deg, var(--color-banner), rgba(255, 255, 255, 0));
+
+}
+.project__content{
+    background-color: var(--color-banner);
+}
+.project__title:hover{
+    color: var(--color-hover-dark);
+}
+.layout__contact::before{
+    background-color: var(--color-banner);
+}
+.contact__subtitle{
+    color: var(--color-hover-dark);
+}
+.contact__btn{
+    background-color: var(--color-primary);
+}
+.new__more{
+    color: var(--color-text-btn);
+}
+.fleft__group{
+    background-color: #27272E;
+    box-shadow: none;
+}
+.fleft__form-control{
+    background-color: #27272E;
+    color: var(--color-title);
+}
+.widget__link:hover{
+    color: var(--color-hover-dark);
+}
+/* dark responsive*/
+.mobile-btn__wrap{
+    background-color: var(--color-btn-dark);
+}
+.mobile-btn__line{
+    background-color: var(--color-title);
+}
+.menu-mobile{
+    background-color: var(--color-banner);
+}
+.author__name{
+    color: var(--color-text-body);
+}
+/* shepes opacos */
+.service-shapes--shape1,
+.proyect-shapes--shape1,
+.new-shapes--shape2{
+    opacity: 0.3;
+}
+.service-shapes--shape2,
+.proyect-shapes--shape2,
+.new-shapes--shape1,
+.new-shapes--shape2,
+.new-shapes--shape3,
+.new-shapes--shape4{
+    opacity: 0.5;
+}
+.service-shapes--shape3,
+.proyect-shapes--shape3,
+.review-shapes--shape3{
+    opacity: 0.5;
+}
